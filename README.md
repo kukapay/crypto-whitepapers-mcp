@@ -2,6 +2,7 @@
 
 An MCP server serving as a structured knowledge base of crypto whitepapers for AI agents to access, analyze, and learn from.
 
+[![smithery badge](https://smithery.ai/badge/@kukapay/crypto-whitepapers-mcp)](https://smithery.ai/server/@kukapay/crypto-whitepapers-mcp)
 [![Discord](https://img.shields.io/discord/1353556181251133481?cacheSeconds=3600)](https://discord.gg/aRnuu2eJ)
 ![GitHub License](https://img.shields.io/github/license/kukapay/crypto-whitepapers-mcp)
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue)
@@ -25,6 +26,15 @@ An MCP server serving as a structured knowledge base of crypto whitepapers for A
 
 ## Setup
 
+### Installing via Smithery
+
+To install Crypto Whitepapers Knowledge Base for Claude Desktop automatically via [Smithery](https://smithery.ai/server/@kukapay/crypto-whitepapers-mcp):
+
+```bash
+npx -y @smithery/cli install @kukapay/crypto-whitepapers-mcp --client claude
+```
+
+### Installing Manually
 1. **Clone the Repository**:
    ```bash
    git clone https://github.com/kukapay/crypto-whitepapers-mcp.git
