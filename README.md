@@ -7,6 +7,8 @@ An MCP server serving as a structured knowledge base of crypto whitepapers for A
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue)
 ![Status](https://img.shields.io/badge/status-active-brightgreen.svg)
 
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/kukapay/crypto-whitepapers-mcp)](https://archestra.ai/mcp-catalog/kukapay__crypto-whitepapers-mcp)
+
 
 ## Features
 
