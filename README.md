@@ -2,6 +2,10 @@
 
 An MCP server serving as a structured knowledge base of crypto whitepapers for AI agents to access, analyze, and learn from.
 
+<a href="https://glama.ai/mcp/servers/@kukapay/crypto-whitepapers-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@kukapay/crypto-whitepapers-mcp/badge" alt="crypto-whitepapers-mcp MCP server" />
+</a>
+
 [![Discord](https://img.shields.io/discord/1353556181251133481?cacheSeconds=3600)](https://discord.gg/aRnuu2eJ)
 ![GitHub License](https://img.shields.io/github/license/kukapay/crypto-whitepapers-mcp)
 ![Python Version](https://img.shields.io/badge/python-3.10+-blue)
@@ -107,4 +111,3 @@ The following tools are available via the MCP server:
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
