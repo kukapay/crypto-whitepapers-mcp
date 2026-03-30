@@ -16,6 +16,10 @@ An MCP server serving as a structured knowledge base of crypto whitepapers for A
 - **List Projects**: View all projects available in the knowledge base.
 - **Claude Desktop Integration**: Access tools and prompts via MCP in Claude Desktop.
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/kukapay-crypto-whitepapers-mcp).
+
 ## Prerequisites
 
 - Python 3.10+
